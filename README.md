@@ -4,7 +4,7 @@
 
 - 索引文件：[plugin-index.json](plugin-index.json)，标题「自用插件」
 - 格式：`format: 1`，由 `@deepseek-ai/dsh-plugin-market-index` 校验，DSH 加载时按同一套规则拒绝整个文件
-- 内容：13 个插件，9 个取自 npm，4 个取自 Git（钉在具体提交上）
+- 内容：16 个插件，12 个取自 npm，4 个取自 Git（钉在具体提交上）
 
 ## 使用
 
@@ -36,6 +36,9 @@
 | [`dsh-rewind-plugin`](https://github.com/SiriLee/dsh-rewind) | 0.21.1 | npm | 会话回退与工作区文件还原 |
 | [`@dsh-code-workspace/workbench`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/workbench) | 0.0.43 | Git | 代码、Git、终端一体化工作台 |
 | [`@dsh-code-workspace/claude-preset`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/claude-preset) | 0.0.1 | Git | 新增 Claude 风格预设，只换系统提示词 |
+| [`@michengai/dsh-btw`](https://github.com/MichengAI/dsh-btw) | 1.4.3 | npm | 一次性只读旁问，独立气泡回复，不执行工具 |
+| [`@michengai/dsh-code-review`](https://github.com/MichengAI/dsh-code-review) | 1.0.15 | npm | Codex 风格代码审查，独立子 agent、范围可选、中英文报告 |
+| [`@michengai/dsh-archive-manager`](https://github.com/MichengAI/dsh-archive-manager) | 1.5.0 | npm | 归档、恢复、收藏与永久删除会话，并诊断损坏的会话日志 |
 
 包名链到插件的仓库：两个 fork 指向 `jafshare` 的安装源，其余指向各自的 `repository`——`dsh-usage` 的仓库名与包名不同，`workbench`、`claude-preset` 指到 monorepo 里的子目录。
 

@@ -247,6 +247,63 @@
           }
         }
       ]
+    },
+    {
+      "name": "@michengai/dsh-btw",
+      "description": "Answers from current context in an independent bubble, no tool execution.",
+      "author": "MichengAI",
+      "repository": { "url": "https://github.com/MichengAI/dsh-btw" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh-plugin", "side-ask", "read-only"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.4.3",
+          "publishTimestamp": 1795510309,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "description": "Codex-style code review with independent agents, flexible scope, and bilingual reports.",
+      "author": "MichengAI",
+      "repository": { "url": "https://github.com/MichengAI/dsh-code-review" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh-plugin", "code-review", "agent"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.15",
+          "publishTimestamp": 1795519848,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-archive-manager",
+      "description": "Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
+      "author": "MichengAI",
+      "repository": { "url": "https://github.com/MichengAI/dsh-archive-manager" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh-plugin", "archive", "sessions", "favorites"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1795570475,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+        }
+      ]
     }
   ]
 }
