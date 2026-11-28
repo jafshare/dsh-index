@@ -225,6 +225,28 @@
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }
       ]
+    },
+    {
+      "name": "@dsh-code-workspace/claude-preset",
+      "description": "Claude-style agent preset for DeepSeek Harness: same tool table as standard, different persona prompt.",
+      "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/claude-preset" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "agent-preset", "prompt"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1795871913,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-code-workspace",
+            "commit": "7a3fcb97de39d9f366b245fce03047fe6e0eba47",
+            "path": "packages/claude-preset"
+          }
+        }
+      ]
     }
   ]
 }
