@@ -1,0 +1,230 @@
+{
+  "format": 1,
+  "title": "自用插件",
+  "plugins": [
+    {
+      "name": "@changfenhuang/dsh-genui",
+      "description": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the ```dsh-ui fence.",
+      "repository": { "url": "https://github.com/omdsh-dev/dsh-genui" },
+      "metadata": {
+        "keywords": ["dsh", "deepseek-harness", "generative-ui", "plugin", "ui"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.15.0",
+          "publishTimestamp": 1793164843,
+          "source": { "type": "npm" },
+          "engines": { "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2" }
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/dsh-usage",
+      "description": "Usage statistics plugin for the dsh web GUI: per-provider balance and coding-plan quota detection plus a live token usage ledger.",
+      "repository": { "url": "https://github.com/zhu1090093659/dsh-web" },
+      "metadata": { "labels": [], "sortKeys": {} },
+      "versions": [
+        {
+          "version": "0.4.15",
+          "publishTimestamp": 1793809126,
+          "source": { "type": "npm" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-context",
+      "description": "Context insight and management for DeepSeek Harness: dashboard and /context command.",
+      "author": "bowenliang123",
+      "repository": { "url": "https://github.com/bowenliang123/dsh-context" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "cordis", "plugin", "context", "token", "ui"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.82.1",
+          "publishTimestamp": 1793957493,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-live-compact",
+      "description": "In-place newest-turn compaction for DeepSeek Harness. Compress while the task runs and keep the prefix.",
+      "author": "MerkyorLynn",
+      "repository": { "url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact" },
+      "metadata": {
+        "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "compaction"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.14",
+          "publishTimestamp": 1795673214,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-live-compact",
+            "commit": "9f211f5cb10e2ec368de0fe83acd0540d10238d7"
+          },
+          "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mnemon",
+      "description": "Composable, view-based context for DeepSeek Harness: pluggable sources and strategies, layered memory and self-evolving skills.",
+      "repository": { "url": "https://github.com/omdsh-dev/dsh-mnemon" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh-plugin", "agent-memory", "context-management", "mnemon"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.56",
+          "publishTimestamp": 1795718306,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mobile",
+      "description": "DeepSeek Harness 移动端适配与安全访问插件，支持局域网、远程连接、Android App 和手机浏览器。",
+      "repository": { "url": "https://github.com/saya-ch/dsh-mobile" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "android", "remote-access", "mobile"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.8.3",
+          "publishTimestamp": 1793876022,
+          "source": { "type": "npm" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-net-proxy",
+      "description": "Route the agent's own network requests (web_search / web_fetch / external APIs) through a configured HTTP or SOCKS5 proxy.",
+      "repository": { "url": "https://github.com/mafeis/dsh-net-proxy" },
+      "metadata": {
+        "keywords": ["deepseek", "harness", "dsh", "dsh-plugin", "proxy", "socks5"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.21",
+          "publishTimestamp": 1791087214,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-net-proxy",
+            "commit": "22eeb33fbdcafdcccc9efde398df31bc3e5ad518"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-notify-me",
+      "description": "离开 DSH 页面也能收到提醒：需要你操作 / 后台回复完成时发系统通知、标题标记与提示音，支持审批快捷裁决与外部推送。",
+      "author": "chromoany",
+      "repository": { "url": "https://github.com/chromoany/dsh-notify-me" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "notification", "approval-alert", "webhook"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.17.0",
+          "publishTimestamp": 1793208448,
+          "source": { "type": "npm" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ops",
+      "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration.",
+      "repository": { "url": "https://github.com/T-Auto/dsh-ops" },
+      "metadata": {
+        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "repository-tools"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1793958259,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.2.3-0" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin",
+      "description": "DeepSeek Harness 社区插件市场：浏览、搜索并安装人工精选的社区插件。",
+      "author": "DSH Plugin Hub contributors",
+      "repository": { "url": "https://github.com/dshplugin/dsh-plugin-hub" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "plugin-marketplace", "community-plugins"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.3.4",
+          "publishTimestamp": 1793853231,
+          "source": { "type": "npm" }
+        }
+      ]
+    },
+    {
+      "name": "dsh-rewind-plugin",
+      "description": "In-window conversation rewind with workspace file restore.",
+      "repository": { "url": "https://github.com/SiriLee/dsh-rewind" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "cordis", "plugin", "rewind", "session"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.21.1",
+          "publishTimestamp": 1793985110,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-code-workspace/workbench",
+      "description": "The code workspace workbench: an integrated code / git / terminal surface for the DSH web GUI.",
+      "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/workbench" },
+      "metadata": {
+        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "workbench", "editor", "git", "terminal"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.43",
+          "publishTimestamp": 1795852174,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-code-workspace",
+            "commit": "5bfdc46509d42576ed61d883b7039ac41b57704b",
+            "path": "packages/workbench"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    }
+  ]
+}
