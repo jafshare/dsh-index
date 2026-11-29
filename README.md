@@ -4,7 +4,7 @@
 
 - 索引文件：[plugin-index.json](plugin-index.json)，标题「自用插件」
 - 格式：`format: 1`，由 `@deepseek-ai/dsh-plugin-market-index` 校验，DSH 加载时按同一套规则拒绝整个文件
-- 内容：15 个插件，11 个取自 npm，4 个取自 Git（钉在具体提交上）
+- 内容：16 个插件，11 个取自 npm，5 个取自 Git（钉在具体提交上）
 
 ## 使用
 
@@ -35,13 +35,14 @@
 | [`dsh-rewind-plugin`](https://github.com/SiriLee/dsh-rewind) | 0.21.1 | npm | 会话回退与工作区文件还原 |
 | [`@dsh-code-workspace/workbench`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/workbench) | 0.0.43 | Git | 代码、Git、终端一体化工作台 |
 | [`@dsh-code-workspace/claude-preset`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/claude-preset) | 0.0.1 | Git | Claude 风格预设，只换系统提示词；win32 上 bash 改由 `dsh-bash-native` 提供 |
+| [`@dsh-code-workspace/find`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/find) | 0.0.1 | Git | Ctrl+F 页面内查找，兼搜当前会话的消息 |
 | [`@michengai/dsh-btw`](https://github.com/MichengAI/dsh-btw) | 1.4.3 | npm | 一次性只读旁问，独立气泡回复，不执行工具 |
 | [`@michengai/dsh-code-review`](https://github.com/MichengAI/dsh-code-review) | 1.0.15 | npm | Codex 风格代码审查，独立子 agent、范围可选、中英文报告 |
 | [`@michengai/dsh-archive-manager`](https://github.com/MichengAI/dsh-archive-manager) | 1.5.0 | npm | 归档、恢复、收藏与永久删除会话，并诊断损坏的会话日志 |
 
-包名链到插件的仓库：两个 fork 指向 `jafshare` 的安装源，其余指向各自的 `repository`——`dsh-usage` 的仓库名与包名不同，`workbench`、`claude-preset` 指到 monorepo 里的子目录。
+包名链到插件的仓库：两个 fork 指向 `jafshare` 的安装源，其余指向各自的 `repository`——`dsh-usage` 的仓库名与包名不同，`workbench`、`claude-preset`、`find` 指到 monorepo 里的子目录。
 
-四个 Git 条目的 `source.url` 指向 `jafshare` 下的仓库并钉在 commit 上：`dsh-live-compact`、`dsh-net-proxy` 是 fork（条目的 `repository` 仍指向上游仓库，只用于展示），`workbench`、`claude-preset` 在自己的 monorepo 的 `packages/` 子目录。改这些条目要同时换 `url` 和 40 位 commit，否则装的还是旧提交。
+五个 Git 条目的 `source.url` 指向 `jafshare` 下的仓库并钉在 commit 上：`dsh-live-compact`、`dsh-net-proxy` 是 fork（条目的 `repository` 仍指向上游仓库，只用于展示），`workbench`、`claude-preset`、`find` 在自己的 monorepo 的 `packages/` 子目录。改这些条目要同时换 `url` 和 40 位 commit，否则装的还是旧提交。
 
 [`dsh-ops`](https://github.com/T-Auto/dsh-ops) 曾经收录，现在移掉了：它的 bash 走 IPC，每次调用都要在 `<DSH_HOME>/dsh-ops/bash-ipc` 下整树复制一份约 174 MB 的私有 MSYS 运行时（[`src/bash-ipc.ts:574`](https://github.com/T-Auto/dsh-ops/blob/d465b75fc9dbb02934077e4645fdbc3b9fa230f6/src/bash-ipc.ts#L574) 的 staging 就是整树 `cpSync`，代校验不过就重拷一代，[`src/bash-ipc.ts:580`](https://github.com/T-Auto/dsh-ops/blob/d465b75fc9dbb02934077e4645fdbc3b9fa230f6/src/bash-ipc.ts#L580) 的注释写明每次 staging 就是一次 174 MB 读），几百兆的开销全花在这上面；它其余的 token 节省一类功能实测没什么用。0.5.7 里这条 staging 路径仍在，只有命中缓存才不重拷。所以 bash 改用 [`dsh-bash-native`](https://github.com/SpookyWaste/dsh-bash-native)（rubash 引擎）提供，[`claude-preset`](https://github.com/jafshare/dsh-code-workspace/tree/main/packages/claude-preset) 在 win32 上已经按这个组合切换。
 

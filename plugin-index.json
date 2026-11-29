@@ -232,6 +232,25 @@
       ]
     },
     {
+      "name": "@dsh-code-workspace/find",
+      "description": "Ctrl+F for the DSH web GUI: find in the visible page and in the current conversation.",
+      "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/find" },
+      "metadata": { "labels": [], "sortKeys": {} },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1795962625,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-code-workspace",
+            "commit": "82c5bed0b10d5ddd6b749ebc574580db26b2e974",
+            "path": "packages/find"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    },
+    {
       "name": "@michengai/dsh-btw",
       "description": "Answers from current context in an independent bubble, no tool execution.",
       "author": "MichengAI",
