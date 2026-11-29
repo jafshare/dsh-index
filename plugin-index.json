@@ -34,6 +34,25 @@
       ]
     },
     {
+      "name": "dsh-bash-native",
+      "description": "dsh-bash-native: a Windows-native POSIX bash executor for the DSH shell seam, with engine resolution and DSH's three-tier file sandbox honored.",
+      "author": "SpookyWaste",
+      "repository": { "url": "https://github.com/SpookyWaste/dsh-bash-native" },
+      "metadata": {
+        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "bash", "windows", "rubash", "sandbox"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.7",
+          "publishTimestamp": 1795414657,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.1.7-rc.2 <0.3.0-0" }
+        }
+      ]
+    },
+    {
       "name": "dsh-context",
       "description": "Context insight and management for DeepSeek Harness: dashboard and /context command.",
       "author": "bowenliang123",
@@ -150,42 +169,6 @@
       ]
     },
     {
-      "name": "dsh-ops",
-      "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration.",
-      "repository": { "url": "https://github.com/T-Auto/dsh-ops" },
-      "metadata": {
-        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "repository-tools"],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "0.5.0",
-          "publishTimestamp": 1793958259,
-          "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.2-rc.1 <0.2.3-0" }
-        }
-      ]
-    },
-    {
-      "name": "dsh-plugin",
-      "description": "DeepSeek Harness 社区插件市场：浏览、搜索并安装人工精选的社区插件。",
-      "author": "DSH Plugin Hub contributors",
-      "repository": { "url": "https://github.com/dshplugin/dsh-plugin-hub" },
-      "metadata": {
-        "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "plugin-marketplace", "community-plugins"],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "2.3.4",
-          "publishTimestamp": 1793853231,
-          "source": { "type": "npm" }
-        }
-      ]
-    },
-    {
       "name": "dsh-rewind-plugin",
       "description": "In-window conversation rewind with workspace file restore.",
       "repository": { "url": "https://github.com/SiriLee/dsh-rewind" },
@@ -215,11 +198,11 @@
       "versions": [
         {
           "version": "0.0.43",
-          "publishTimestamp": 1795852174,
+          "publishTimestamp": 1795935504,
           "source": {
             "type": "git",
             "url": "https://github.com/jafshare/dsh-code-workspace",
-            "commit": "5bfdc46509d42576ed61d883b7039ac41b57704b",
+            "commit": "82ed35fd6755fbf35f924490c5685044a03b0d86",
             "path": "packages/workbench"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
@@ -238,11 +221,11 @@
       "versions": [
         {
           "version": "0.0.1",
-          "publishTimestamp": 1795871913,
+          "publishTimestamp": 1795935504,
           "source": {
             "type": "git",
             "url": "https://github.com/jafshare/dsh-code-workspace",
-            "commit": "7a3fcb97de39d9f366b245fce03047fe6e0eba47",
+            "commit": "82ed35fd6755fbf35f924490c5685044a03b0d86",
             "path": "packages/claude-preset"
           }
         }
