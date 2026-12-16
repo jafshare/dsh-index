@@ -13,10 +13,10 @@
       },
       "versions": [
         {
-          "version": "0.15.0",
-          "publishTimestamp": 1793164843,
+          "version": "0.18.2",
+          "publishTimestamp": 1797317209,
           "source": { "type": "npm" },
-          "engines": { "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2" }
+          "engines": { "dsh": "^0.2.0-rc.1 <0.2.3-alpha.1 || ^0.2.1-alpha.1 <0.2.3-alpha.1 || ^0.2.2-alpha.2 <0.2.3-alpha.1 || ^0.2.3-alpha.2 || ^0.3.0-alpha.1 <0.4.0-0" }
         }
       ]
     },
@@ -27,28 +27,29 @@
       "metadata": { "labels": [], "sortKeys": {} },
       "versions": [
         {
-          "version": "0.4.15",
-          "publishTimestamp": 1793809126,
-          "source": { "type": "npm" }
+          "version": "0.4.27",
+          "publishTimestamp": 1797353339,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.3.0-rc.2" }
         }
       ]
     },
     {
       "name": "dsh-bash-native",
-      "description": "dsh-bash-native: a Windows-native POSIX bash executor for the DSH shell seam, with engine resolution and DSH's three-tier file sandbox honored.",
+      "description": "dsh-bash-native: a Windows-native POSIX bash executor for the DSH shell seam, with visible sidebar terminals, engine resolution and DSH's three-tier file sandbox honored.",
       "author": "SpookyWaste",
       "repository": { "url": "https://github.com/SpookyWaste/dsh-bash-native" },
       "metadata": {
-        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "bash", "windows", "rubash", "sandbox"],
+        "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "bash", "windows", "rubash", "sandbox", "terminal", "sidebar"],
         "labels": [],
         "sortKeys": {}
       },
       "versions": [
         {
-          "version": "0.3.7",
-          "publishTimestamp": 1795414657,
+          "version": "0.4.3",
+          "publishTimestamp": 1797259614,
           "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.1.7-rc.2 <0.3.0-0" }
+          "engines": { "dsh": ">=0.1.7-rc.2 <0.4.0-0" }
         }
       ]
     },
@@ -72,29 +73,6 @@
       ]
     },
     {
-      "name": "dsh-live-compact",
-      "description": "In-place newest-turn compaction for DeepSeek Harness. Compress while the task runs and keep the prefix.",
-      "author": "MerkyorLynn",
-      "repository": { "url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact" },
-      "metadata": {
-        "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "compaction"],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "1.1.14",
-          "publishTimestamp": 1795673214,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/jafshare/dsh-live-compact",
-            "commit": "9f211f5cb10e2ec368de0fe83acd0540d10238d7"
-          },
-          "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0" }
-        }
-      ]
-    },
-    {
       "name": "dsh-mnemon",
       "description": "Composable, view-based context for DeepSeek Harness: pluggable sources and strategies, layered memory and self-evolving skills.",
       "repository": { "url": "https://github.com/omdsh-dev/dsh-mnemon" },
@@ -105,10 +83,10 @@
       },
       "versions": [
         {
-          "version": "0.5.56",
-          "publishTimestamp": 1795718306,
+          "version": "0.5.69",
+          "publishTimestamp": 1797359592,
           "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0" }
+          "engines": { "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0" }
         }
       ]
     },
@@ -162,8 +140,8 @@
       },
       "versions": [
         {
-          "version": "1.17.0",
-          "publishTimestamp": 1793208448,
+          "version": "1.28.13",
+          "publishTimestamp": 1797350163,
           "source": { "type": "npm" }
         }
       ]
@@ -179,10 +157,10 @@
       },
       "versions": [
         {
-          "version": "0.21.1",
-          "publishTimestamp": 1793985110,
+          "version": "0.28.0",
+          "publishTimestamp": 1797087603,
           "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+          "engines": { "dsh": ">=0.3.0-rc.1 <0.4.0-0" }
         }
       ]
     },
@@ -197,12 +175,12 @@
       },
       "versions": [
         {
-          "version": "0.0.43",
-          "publishTimestamp": 1795935504,
+          "version": "0.0.44",
+          "publishTimestamp": 1797415369,
           "source": {
             "type": "git",
             "url": "https://github.com/jafshare/dsh-code-workspace",
-            "commit": "82ed35fd6755fbf35f924490c5685044a03b0d86",
+            "commit": "2b77cc7f0973175ede4d1fb9b1bea2134cb4551f",
             "path": "packages/workbench"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
@@ -210,7 +188,7 @@
       ]
     },
     {
-      "name": "@dsh-code-workspace/claude-preset",
+      "name": "@jafshare/dsh-claude-preset",
       "description": "Claude-style agent preset for DeepSeek Harness: same tool table as standard, different persona prompt.",
       "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/claude-preset" },
       "metadata": {
@@ -220,12 +198,12 @@
       },
       "versions": [
         {
-          "version": "0.0.1",
-          "publishTimestamp": 1795935504,
+          "version": "0.0.2",
+          "publishTimestamp": 1797415369,
           "source": {
             "type": "git",
             "url": "https://github.com/jafshare/dsh-code-workspace",
-            "commit": "82ed35fd6755fbf35f924490c5685044a03b0d86",
+            "commit": "2b77cc7f0973175ede4d1fb9b1bea2134cb4551f",
             "path": "packages/claude-preset"
           }
         }
@@ -239,12 +217,50 @@
       "versions": [
         {
           "version": "0.0.1",
-          "publishTimestamp": 1795962625,
+          "publishTimestamp": 1797415369,
           "source": {
             "type": "git",
             "url": "https://github.com/jafshare/dsh-code-workspace",
-            "commit": "82c5bed0b10d5ddd6b749ebc574580db26b2e974",
+            "commit": "2b77cc7f0973175ede4d1fb9b1bea2134cb4551f",
             "path": "packages/find"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    },
+    {
+      "name": "@jafshare/dsh-cache-diagnostic",
+      "description": "Cache-hit diagnosis for the DSH web GUI: replaces the composer's cache pill with a per-request drop list and prefix-invalidation attribution.",
+      "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/cache-diagnostic" },
+      "metadata": { "labels": [], "sortKeys": {} },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1797415369,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-code-workspace",
+            "commit": "2b77cc7f0973175ede4d1fb9b1bea2134cb4551f",
+            "path": "packages/cache-diagnostic"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    },
+    {
+      "name": "@jafshare/dsh-session-handoff",
+      "description": "Hand a session's content to a fresh one: summarize the old conversation into a new session and mark the old title 待归档_.",
+      "repository": { "url": "https://github.com/jafshare/dsh-code-workspace", "directory": "packages/session-handoff" },
+      "metadata": { "labels": [], "sortKeys": {} },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1797415369,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jafshare/dsh-code-workspace",
+            "commit": "2b77cc7f0973175ede4d1fb9b1bea2134cb4551f",
+            "path": "packages/session-handoff"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }
@@ -262,29 +278,10 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1795510309,
+          "version": "1.4.9",
+          "publishTimestamp": 1797429564,
           "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
-        }
-      ]
-    },
-    {
-      "name": "@michengai/dsh-code-review",
-      "description": "Codex-style code review with independent agents, flexible scope, and bilingual reports.",
-      "author": "MichengAI",
-      "repository": { "url": "https://github.com/MichengAI/dsh-code-review" },
-      "metadata": {
-        "keywords": ["deepseek-harness", "dsh-plugin", "code-review", "agent"],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "1.0.15",
-          "publishTimestamp": 1795519848,
-          "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.4.0-0" }
         }
       ]
     },
@@ -300,10 +297,10 @@
       },
       "versions": [
         {
-          "version": "1.5.0",
-          "publishTimestamp": 1795570475,
+          "version": "1.9.1",
+          "publishTimestamp": 1797429759,
           "source": { "type": "npm" },
-          "engines": { "dsh": ">=0.2.2-rc.1 <0.3.0-0" }
+          "engines": { "dsh": ">=0.2.2-rc.1 <0.4.0-0" }
         }
       ]
     }
